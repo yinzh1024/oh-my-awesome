@@ -707,6 +707,12 @@
   "model": "deepseek-flash",
   "manual": false
  },
+ "anomalyco/opencode-rune": {
+  "summary": "基于 Rust 的 OpenCode 桌面客户端，并提供可嵌入的 Rune 会话 crate",
+  "hash": "b49f44882608c7c2",
+  "model": "deepseek-flash",
+  "manual": false
+ },
  "aria2/aria2": {
   "summary": "轻量级命令行下载工具，支持 HTTP/HTTPS、FTP、SFTP、BitTorrent 和 Metalink 多协议多源，C++11 编写，跨平台",
   "hash": "cee3e4b0d8f911ef",
