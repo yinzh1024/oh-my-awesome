@@ -846,8 +846,8 @@
   "manual": false
  },
  "cathrynlavery/diagram-design": {
-  "summary": "为 Claude Code、Codex、GitHub Copilot 等 AI 编程工具提供 52 种编辑级图表设计，输出自包含 HTML+SVG，无阴影，告别",
-  "hash": "4a80224a4c013169",
+  "summary": "为 Claude Code、Codex、GitHub Copilot 等 AI 编码工具提供 54 种编辑级图表设计，输出自包含 HTML+SVG，无阴影，告别",
+  "hash": "7888eab07e2dc9ed",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -1326,8 +1326,8 @@
   "manual": false
  },
  "harlanc/xiu": {
-  "summary": "纯 Rust 实现的高性能安全直播流媒体服务器，支持 RTMP 集群、RTSP、WebRTC WHIP/WHEP、HTTP-FLV 和 HLS",
-  "hash": "d4d90a4c8f08e4d3",
+  "summary": "纯 Rust 实现的高性能安全直播媒体服务器，支持 SRT/RTMP 集群/RTSP/WebRTC/HTTP-FLV/HLS",
+  "hash": "b3d0b57e08d07d2f",
   "model": "deepseek-flash",
   "manual": false
  },
