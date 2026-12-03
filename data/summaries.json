@@ -78,8 +78,8 @@
   "manual": false
  },
  "AlexxIT/go2rtc": {
-  "summary": "用 Go 编写的全能摄像头流媒体服务器，支持 RTSP、WebRTC、HLS、MJPEG 等协议，可接入 Home Assistant、HomeKit 与 FF",
-  "hash": "2a9c24091780a3c1",
+  "summary": "用 Go 编写的通用低延迟媒体网关，支持 RTSP、HLS、WebRTC 等协议，可将摄像头流接入 Home Assistant 与 HomeKit",
+  "hash": "b5b6d970f52bd6dc",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -240,8 +240,8 @@
   "manual": false
  },
  "KittenML/KittenTTS": {
-  "summary": "开源 SOTA 文本转语音模型，纯 CPU 即可运行，基于 Python 实现",
-  "hash": "b104dd7cb1be7ccf",
+  "summary": "开源前沿语音合成与识别工具，基于Python，支持TTS和ASR",
+  "hash": "8c7b27cbc6fad7b7",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -1788,8 +1788,8 @@
   "manual": false
  },
  "lvgl/lvgl": {
-  "summary": "面向小型 MCU 和 3D MPU 的免费全功能嵌入式 UI 库，用 C 编写，支持 Arduino、ESP32 和墨水屏",
-  "hash": "d1dcd3ccb558adbf",
+  "summary": "面向小型MCU和3D MPU的免费全功能嵌入式UI库，支持C直接调用及LVGL XML声明式开发，可Figma导入、实时预览、免刷机更新界面",
+  "hash": "7fb216c53635af6a",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -2820,8 +2820,8 @@
   "manual": false
  },
  "yes999zc/rui": {
-  "summary": "自托管家庭语音助手，FastAPI 控制面加本地 AEC/KWS/VAD 音频面，Vue 3 控制台，Docker 一键部署于 NAS",
-  "hash": "206c55e8df713421",
+  "summary": "已归档的本地优先智能家居语音项目，集成ASR、AEC、KWS与MCP，基于FastAPI和Docker，已迁移至Home Mate",
+  "hash": "1d4f80e6043a40e9",
   "model": "deepseek-flash",
   "manual": false
  },
