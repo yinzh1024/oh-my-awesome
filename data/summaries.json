@@ -971,6 +971,12 @@
   "model": "deepseek-flash",
   "manual": false
  },
+ "cosmo-wander-ai/cosmo-edge": {
+  "summary": "生产级 C++ 边缘 AI 引擎，支持 Sophon、RKNN 与 x86 上的视频分析与端侧 VLM，提供可视化编排、实时 OSD、事件与可复现基准测试",
+  "hash": "de5b33fc9c56c8e9",
+  "model": "deepseek-flash",
+  "manual": false
+ },
  "crayzeewulf/libserial": {
   "summary": "C++ 串口编程库，封装 Linux 下 RS-232 与 USB 串口通信，简化配置与读写操作",
   "hash": "de252b7b6890d5cc",
