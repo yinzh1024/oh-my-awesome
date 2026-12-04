@@ -803,6 +803,12 @@
   "model": "deepseek-flash",
   "manual": false
  },
+ "bjarneo/cliamp": {
+  "summary": "基于 Go 的终端音乐播放器，灵感来自 Winamp，支持 Icecast、Jellyfin、Navidrome 和 m3u 播放列表",
+  "hash": "b9362e294c1d178f",
+  "model": "deepseek-flash",
+  "manual": false
+ },
  "blakeblackshear/frigate": {
   "summary": "基于实时本地目标检测的 IP 摄像头 NVR，支持 Google Coral 与 Home Assistant 集成",
   "hash": "0b471466dd47136f",
@@ -1842,8 +1848,8 @@
   "manual": false
  },
  "mbadolato/iTerm2-Color-Schemes": {
-  "summary": "收录超1000款终端配色方案，覆盖iTerm2并移植到Konsole、PuTTY、Kitty、Ghostty等数十种终端",
-  "hash": "19bdf0151549dfed",
+  "summary": "收录超1200款终端配色方案，覆盖iTerm2并移植到Konsole、PuTTY、Kitty、Windows Terminal等数十种终端",
+  "hash": "ca824b1ad95d4c8d",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -2268,8 +2274,8 @@
   "manual": false
  },
  "qier222/YesPlayMusic": {
-  "summary": "高颜值跨平台桌面音乐播放器，支持本地文件、Emby/Jellyfin媒体服务器及插件扩展",
-  "hash": "5dd1ff5e53224c47",
+  "summary": "基于 Flutter 的跨平台开源桌面音乐播放器，支持插件扩展，可接入 Emby、Jellyfin 等媒体服务",
+  "hash": "d1723bf4bb9d2a90",
   "model": "deepseek-flash",
   "manual": false
  },
