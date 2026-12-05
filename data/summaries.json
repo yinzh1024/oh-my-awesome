@@ -1974,8 +1974,8 @@
   "manual": false
  },
  "morluto/rea": {
-  "summary": "用 TypeScript 打造逆向工程智能体，从应用行为到原生二进制皆可分析",
-  "hash": "34ca89d2ed900da6",
+  "summary": "TypeScript 编写的逆向工程工具，可从应用行为分析到原生二进制，支持 Android 与 AI 辅助",
+  "hash": "d3e231096345e925",
   "model": "deepseek-flash",
   "manual": false
  },
