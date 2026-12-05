@@ -90,8 +90,8 @@
   "manual": false
  },
  "AnalyseDeCircuit/oxideterm": {
-  "summary": "基于 Rust 和 GPUI 的原生终端工作区，支持本地与 SSH，内置 MCP 工具，无 WebView、无遥测",
-  "hash": "2219c36feaf8d73c",
+  "summary": "基于 Rust 和 GPUI 的原生终端，集成 SSH、Mosh、SFTP、Docker、串口、Telnet、BLE、RDP/VNC/SPICE 及 SSH 隧",
+  "hash": "d4e6cf8fd0ebe0a4",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -1974,8 +1974,8 @@
   "manual": false
  },
  "morluto/rea": {
-  "summary": "用 AI agent 逆向分析应用行为与原生二进制，TypeScript 编写的 CLI 工具，支持 Claude Code 和 Codex，适用于 CTF",
-  "hash": "d1e828aba8442cfe",
+  "summary": "用 TypeScript 打造逆向工程智能体，从应用行为到原生二进制皆可分析",
+  "hash": "34ca89d2ed900da6",
   "model": "deepseek-flash",
   "manual": false
  },
