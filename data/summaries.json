@@ -1235,6 +1235,12 @@
   "model": "deepseek-flash",
   "manual": false
  },
+ "furry-maimai-fork/folia-lite": {
+  "summary": "Folia 安卓精简版，WebView 复用原版界面，Kotlin 原生读取系统播放状态与歌词",
+  "hash": "64afa3f82e04d877",
+  "model": "deepseek-flash",
+  "manual": false
+ },
  "gabime/spdlog": {
   "summary": "高性能 C++ 日志库，支持 header-only 引入，兼容 C++11，提供快速异步与格式化输出",
   "hash": "f34bfec221ff52cb",
