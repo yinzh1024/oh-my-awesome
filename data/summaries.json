@@ -173,6 +173,12 @@
   "model": "deepseek-flash",
   "manual": false
  },
+ "FlashML-org/FreeVideo": {
+  "summary": "在普通电脑上跑 MiniMax H3 视频生成，最低 8GB 显存加 16GB 内存，并按硬件自动适配加速路径",
+  "hash": "2596804b4228d16c",
+  "model": "deepseek-flash",
+  "manual": false
+ },
  "Gathin23/cleanyourtv": {
   "summary": "通过 Wi-Fi 用 ADB 清理 Android 或 Google TV 预装软件，并换成 Apple TV 风格桌面",
   "hash": "48e423848e0be6ef",
@@ -833,6 +839,12 @@
   "model": "deepseek-flash",
   "manual": false
  },
+ "build123d/build123d": {
+  "summary": "基于 Python 的 B-rep 参数化 CAD 编程库，支持 3D 打印建模，兼容 OpenCascade 内核",
+  "hash": "eb67a668359e2681",
+  "model": "deepseek-flash",
+  "manual": false
+ },
  "byteman/mgcpp": {
   "summary": "MiniGUI 的 C++ 封装实现，用面向对象方式简化嵌入式 GUI 开发",
   "hash": "1f405144e6a82589",
@@ -1310,12 +1322,6 @@
  "gsd-build/get-shit-done": {
   "summary": "为 Claude Code 打造的轻量级元提示与上下文工程系统，用规范驱动开发流程",
   "hash": "8dccfa2c102de84d",
-  "model": "deepseek-flash",
-  "manual": false
- },
- "gumyr/build123d": {
-  "summary": "基于 OpenCascade 的 Python CAD 编程库，用代码构建 B-rep 实体模型，支持 3D 打印与导出",
-  "hash": "eb67a668359e2681",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -1860,8 +1866,8 @@
   "manual": false
  },
  "mbadolato/iTerm2-Color-Schemes": {
-  "summary": "收录超1200款终端配色方案，覆盖iTerm2并移植到Konsole、PuTTY、Kitty、Windows Terminal等数十种终端",
-  "hash": "ca824b1ad95d4c8d",
+  "summary": "收录超1250款终端配色方案，覆盖iTerm2并移植至Konsole、PuTTY、Kitty、Windows Terminal等数十种终端",
+  "hash": "2dbd12fc12b02496",
   "model": "deepseek-flash",
   "manual": false
  },
