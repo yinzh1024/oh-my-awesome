@@ -432,8 +432,8 @@
   "manual": false
  },
  "RocketChat/Rocket.Chat": {
-  "summary": "开源安全通信平台，支持消息、语音、视频与受控AI，面向国防和政府场景，基于TypeScript和Meteor构建",
-  "hash": "df89f6dd3da156e7",
+  "summary": "开源安全协作平台，支持聊天与团队沟通，采用TypeScript和Meteor构建，适用于国防与政府场景",
+  "hash": "04f4aa89ed8e2e31",
   "model": "deepseek-flash",
   "manual": false
  },
