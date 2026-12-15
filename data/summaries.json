@@ -149,12 +149,6 @@
   "model": "deepseek-flash",
   "manual": false
  },
- "Egonex-AI/Understand-Anything": {
-  "summary": "把任意代码转成可交互知识图谱，支持探索、搜索与提问，兼容 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等，TypeS",
-  "hash": "878f329fa43038bf",
-  "model": "deepseek-flash",
-  "manual": false
- },
  "Electricitysheep/dsh-handbook": {
   "summary": "DeepSeek Harness 从零上手手册，涵盖安装、插件开发、性能调优与多 Agent 实测对比，附中英 PDF",
   "hash": "15a4f9aca72e8e60",
@@ -254,6 +248,12 @@
  "Knighthana/sudo-elevation": {
   "summary": "给LLM Agent用的sudo授权工具，无需解除本机管理员验证即可单独授予Agent管理员权限",
   "hash": "9e3038b44cf63d5d",
+  "model": "deepseek-flash",
+  "manual": false
+ },
+ "KnowifyLab/Understand-Anything": {
+  "summary": "把任意代码转成可探索、搜索、提问的交互式知识图谱，支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等 AI 编程工",
+  "hash": "878f329fa43038bf",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -872,6 +872,12 @@
  "ccch1mneyyy/dsh-Go": {
   "summary": "基于 Dart 的 Android 应用，让 DeepSeek Harness 在手机本机运行 AI 编码代理，也可远程遥控电脑",
   "hash": "50e5474dd3585e28",
+  "model": "deepseek-flash",
+  "manual": false
+ },
+ "ccch1mneyyy/dsh-TUI": {
+  "summary": "DSH 官方首推的终端 TUI 插件，基于 Ink 与 React，高性能低占用，带像素鲸鱼和流畅鼠标交互，npm 一键安装",
+  "hash": "6f8251aeb0462b33",
   "model": "deepseek-flash",
   "manual": false
  },
