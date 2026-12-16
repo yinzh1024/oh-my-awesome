@@ -1878,8 +1878,8 @@
   "manual": false
  },
  "mbadolato/iTerm2-Color-Schemes": {
-  "summary": "收录超1250款终端配色方案，覆盖iTerm2并移植至Konsole、PuTTY、Kitty、Windows Terminal等数十种终端",
-  "hash": "2dbd12fc12b02496",
+  "summary": "收录 1300 多套 iTerm 终端配色方案，并移植到 Konsole、PuTTY、Kitty、Windows Terminal 等数十种终端",
+  "hash": "72ca4f0f7151f623",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -1946,6 +1946,12 @@
  "microsoft/Bringing-Old-Photos-Back-to-Life": {
   "summary": "基于 PyTorch 的 GAN 框架，修复破损老照片的划痕、噪点并还原色彩，CVPR 2020 oral 论文官方实现",
   "hash": "057b3b4c154649b2",
+  "model": "deepseek-flash",
+  "manual": false
+ },
+ "microsoft/FreeHand": {
+  "summary": "仅保留一个 bash 工具和约 200 词提示词的极简 agent harness，让模型自主管理上下文，并实时计量上下文、成本与耗时",
+  "hash": "071c34b14cb87912",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -2792,6 +2798,12 @@
  "worldveil/photomosaic": {
   "summary": "用机器学习与相似度搜索把家庭照片拼成趣味马赛克、GIF和壁画，基于 Jupyter Notebook 实现",
   "hash": "4f98c73d4e7beec2",
+  "model": "deepseek-flash",
+  "manual": false
+ },
+ "wrong-nebula/sculta": {
+  "summary": "纯 Rust 实现的 1.2 MB 轻量 3D 建模引擎，支持 B-rep 建模、CLI 与 MCP 服务，是 headless Blender 的独立替代方案",
+  "hash": "b778bb4254b3432f",
   "model": "deepseek-flash",
   "manual": false
  },
