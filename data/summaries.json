@@ -90,8 +90,8 @@
   "manual": false
  },
  "AnalyseDeCircuit/oxideterm": {
-  "summary": "基于 Rust 和 GPUI 的原生终端，集成 SSH、Mosh、SFTP、Docker、串口、Telnet、BLE、RDP/VNC/SPICE 及 SSH 隧",
-  "hash": "d4e6cf8fd0ebe0a4",
+  "summary": "基于 Rust 与 GPUI 的高性能终端模拟器和 SSH 客户端，内存占用低，支持多会话、本地优先与 MCP",
+  "hash": "3b3f64105b9e04e4",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -1356,8 +1356,8 @@
   "manual": false
  },
  "harlanc/xiu": {
-  "summary": "纯 Rust 实现的高性能安全直播媒体服务器，支持 SRT/RTMP 集群/RTSP/WebRTC/HTTP-FLV/HLS",
-  "hash": "b3d0b57e08d07d2f",
+  "summary": "纯 Rust 实现的高性能安全直播媒体服务器，支持 SRT、RTMP 集群、RTSP、WebRTC、HTTP-FLV、HLS 与 Media Over Quic",
+  "hash": "4f8e90ad7cab4252",
   "model": "deepseek-flash",
   "manual": false
  },
