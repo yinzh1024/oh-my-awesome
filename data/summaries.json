@@ -300,8 +300,8 @@
   "manual": false
  },
  "Mi-Bee-Studio/MiBeeNvr": {
-  "summary": "用 Go 写的轻量自托管 NVR，单个静态二进制零依赖，内置 Web UI，支持 RTSP/ONVIF/小米/GB28181/WHIP 摄像头与 RTMP/SR",
-  "hash": "7f4fc549b4a3f017",
+  "summary": "Go 编写的轻量自托管 NVR，单静态二进制零依赖，支持 GB28181/GB35114、热成像测温、RBAC 审计与 ARM 低功耗部署",
+  "hash": "9382c69212bf3652",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -1254,8 +1254,8 @@
   "manual": false
  },
  "furry-maimai-fork/folia-lite": {
-  "summary": "Folia 安卓精简版，WebView 复用原版界面，Kotlin 原生读取系统播放状态与歌词",
-  "hash": "64afa3f82e04d877",
+  "summary": "Folia 安卓精简版，复用原版界面，Kotlin 读取系统播放状态与歌词，支持电脑手机多端互控同步",
+  "hash": "f06dcd2fcd21683d",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -1356,8 +1356,8 @@
   "manual": false
  },
  "harlanc/xiu": {
-  "summary": "纯 Rust 实现的高性能安全直播媒体服务器，支持 SRT、RTMP 集群、RTSP、WebRTC、HTTP-FLV、HLS 与 Media Over Quic",
-  "hash": "4f8e90ad7cab4252",
+  "summary": "纯 Rust 实现的高性能安全直播媒体服务器，支持 SRT、RTMP 集群、RTSP、WebRTC、HTTP-FLV、HLS 与 Media-Over-QUIC",
+  "hash": "47e0fed6f879a30f",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -2742,8 +2742,8 @@
   "manual": false
  },
  "vnotex/vnote": {
-  "summary": "基于 C++ 的本地笔记平台，主打 Markdown、思维导图、Typst 与纯文本编辑，支持 Vim 操作，原生速度流畅",
-  "hash": "1562784af9df3bca",
+  "summary": "基于 C++ 的原生高速笔记平台，支持 Markdown、思维导图、Typst、富文本与纯文本编辑",
+  "hash": "94bd873107b796d6",
   "model": "deepseek-flash",
   "manual": false
  },
