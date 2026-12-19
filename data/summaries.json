@@ -455,9 +455,9 @@
   "model": "deepseek-flash",
   "manual": false
  },
- "ShiqiYu/libfacedetection": {
-  "summary": "开源人脸检测库，基于CNN实现，速度可达1000FPS，支持ARM平台",
-  "hash": "6d34dcf87997bfb5",
+ "ShiqiYu/YuNet": {
+  "summary": "面向 CPU 与边缘设备的轻量级人脸检测模型，支持 C/C++、Rust 与 ONNX，前身为 libfacedetection",
+  "hash": "c091aa58f58bcc41",
   "model": "deepseek-flash",
   "manual": false
  },
