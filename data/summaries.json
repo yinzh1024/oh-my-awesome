@@ -2742,8 +2742,8 @@
   "manual": false
  },
  "vnotex/vnote": {
-  "summary": "基于 C++ 的原生高速笔记平台，支持 Markdown、思维导图、Typst、富文本与纯文本编辑",
-  "hash": "94bd873107b796d6",
+  "summary": "基于 C++ 的原生高速笔记平台，支持 Markdown、思维导图、AsciiDoc、Typst、富文本与纯文本编辑",
+  "hash": "9a406c3abb76cb10",
   "model": "deepseek-flash",
   "manual": false
  },
