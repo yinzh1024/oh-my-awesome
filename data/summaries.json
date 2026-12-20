@@ -301,7 +301,7 @@
  },
  "Mi-Bee-Studio/MiBeeNvr": {
   "summary": "Go 编写的轻量自托管 NVR，单静态二进制零依赖，支持 GB28181/GB35114、热成像测温、RBAC 审计与 ARM 低功耗部署",
-  "hash": "9382c69212bf3652",
+  "hash": "a352a99b105286fe",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -1356,8 +1356,8 @@
   "manual": false
  },
  "harlanc/xiu": {
-  "summary": "纯 Rust 实现的高性能安全直播媒体服务器，支持 SRT、RTMP 集群、RTSP、WebRTC、HTTP-FLV、HLS 与 Media-Over-QUIC",
-  "hash": "47e0fed6f879a30f",
+  "summary": "纯 Rust 实现的高性能安全直播媒体服务器，支持 RTMP 集群、RTSP、WebRTC、HTTP-FLV、HLS、SRT 与 Media-Over-QUIC",
+  "hash": "c9eb4e17d96eab38",
   "model": "deepseek-flash",
   "manual": false
  },
