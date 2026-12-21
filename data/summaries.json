@@ -90,8 +90,8 @@
   "manual": false
  },
  "AnalyseDeCircuit/oxideterm": {
-  "summary": "基于 Rust 与 GPUI 的高性能终端模拟器和 SSH 客户端，内存占用低，支持多会话、本地优先与 MCP",
-  "hash": "3b3f64105b9e04e4",
+  "summary": "Rust 编写的高性能跨平台终端模拟器与 SSH 客户端，支持 Mosh、MCP 与 AI 终端，本地优先、多会话低内存占用",
+  "hash": "6f4547773bf7589c",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -1398,8 +1398,8 @@
   "manual": false
  },
  "heygen-com/hyperframes": {
-  "summary": "开源 AI 视频编辑器，用 HTML 编写、渲染为 MP4，可剪辑自有素材或借 Claude Code、Codex 与 Studio 应用生成重制视频",
-  "hash": "79e44c5a3af476c7",
+  "summary": "开源 AI 视频编辑器，用 HTML 编写动画，经 FFmpeg 渲染为 MP4，可配合 Claude Code、Codex 或 Studio 应用剪辑与重制视",
+  "hash": "d7580da951852ae2",
   "model": "deepseek-flash",
   "manual": false
  },
