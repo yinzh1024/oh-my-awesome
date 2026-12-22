@@ -1824,8 +1824,8 @@
   "manual": false
  },
  "lvgl/lvgl": {
-  "summary": "面向小型MCU和3D MPU的免费全功能嵌入式UI库，支持C直接调用及LVGL XML声明式开发，可Figma导入、实时预览、免刷机更新界面",
-  "hash": "7fb216c53635af6a",
+  "summary": "面向小型 MCU 与支持 3D 的 MPU 的免费全功能嵌入式 UI 库，支持 XML 声明式界面、Figma 导入与运行时更新",
+  "hash": "50436da84f1dce70",
   "model": "deepseek-flash",
   "manual": false
  },
