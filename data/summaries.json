@@ -870,8 +870,8 @@
   "manual": false
  },
  "ccch1mneyyy/dsh-Go": {
-  "summary": "基于 Dart 的 Android 应用，让 DeepSeek Harness 在手机本机运行 AI 编码代理，也可远程遥控电脑",
-  "hash": "50e5474dd3585e28",
+  "summary": "用 Dart 开发的 Android 应用，把 DeepSeek Harness、Claude Code、Codex 等编码 Agent 装进手机，本机运行并可",
+  "hash": "c30ea5503c62a2aa",
   "model": "deepseek-flash",
   "manual": false
  },
