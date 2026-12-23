@@ -869,18 +869,6 @@
   "model": "deepseek-flash",
   "manual": false
  },
- "ccch1mneyyy/dsh-Go": {
-  "summary": "用 Dart 开发的 Android 应用，把 DeepSeek Harness、Claude Code、Codex 等编码 Agent 装进手机，本机运行并可",
-  "hash": "c30ea5503c62a2aa",
-  "model": "deepseek-flash",
-  "manual": false
- },
- "ccch1mneyyy/dsh-TUI": {
-  "summary": "DSH 官方首推的终端 TUI 插件，基于 Ink 与 React，高性能低占用，带像素鲸鱼和流畅鼠标交互，npm 一键安装",
-  "hash": "6f8251aeb0462b33",
-  "model": "deepseek-flash",
-  "manual": false
- },
  "cesanta/mongoose": {
   "summary": "面向嵌入式设备的 C 语言网络库，集成 TCP/IP 协议栈、HTTP、WebSocket、MQTT 与 TLS 1.3，适用于 IoT 场景",
   "hash": "c3aa8d876e4678a3",
@@ -1356,8 +1344,8 @@
   "manual": false
  },
  "harlanc/xiu": {
-  "summary": "纯 Rust 实现的高性能安全直播媒体服务器，支持 RTMP 集群、RTSP、WebRTC、HTTP-FLV、HLS、SRT 与 Media-Over-QUIC",
-  "hash": "c9eb4e17d96eab38",
+  "summary": "纯 Rust 实现的高性能安全直播媒体服务器，支持 RTMP 集群、RTSP、WebRTC、HTTP-FLV、HLS 及 Media-Over-QUIC",
+  "hash": "501300e477c7cc68",
   "model": "deepseek-flash",
   "manual": false
  },
