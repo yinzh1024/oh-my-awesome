@@ -84,8 +84,8 @@
   "manual": false
  },
  "Ampixa/sanoTTS": {
-  "summary": "29.4万至227万参数的神经TTS，可在3美元芯片、浏览器或Python中低延迟流式运行",
-  "hash": "e44cf7e2bd296c5f",
+  "summary": "8k-110k 参数的微型神经 TTS，用 C 实现，可在浏览器、Python、ESP32 等边缘设备上低延迟流式运行",
+  "hash": "57ed823e3b7c27ad",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -866,6 +866,18 @@
  "cathrynlavery/diagram-design": {
   "summary": "为 Claude Code、Codex、GitHub Copilot 等 AI 编码工具提供 54 种编辑级图表设计，输出自包含 HTML+SVG，无阴影，告别",
   "hash": "7888eab07e2dc9ed",
+  "model": "deepseek-flash",
+  "manual": false
+ },
+ "ccch1mneyyy/dsh-Go": {
+  "summary": "用 Dart 开发的 Android 应用，把 DeepSeek Harness、Claude Code、Codex 等编码 Agent 装进手机，既能本机运行",
+  "hash": "c30ea5503c62a2aa",
+  "model": "deepseek-flash",
+  "manual": false
+ },
+ "ccch1mneyyy/dsh-TUI": {
+  "summary": "DSH 官方首推的终端 TUI 插件，基于 Ink/React 与 TypeScript，高性能低占用，支持流畅鼠标交互和像素鲸鱼动画，npm 一键安装",
+  "hash": "6f8251aeb0462b33",
   "model": "deepseek-flash",
   "manual": false
  },
