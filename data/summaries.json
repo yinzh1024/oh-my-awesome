@@ -461,6 +461,12 @@
   "model": "deepseek-flash",
   "manual": false
  },
+ "SoulLinkIly/HiShare": {
+  "summary": "用 Rust 与 Win32 在 Windows 上实现华为分享与鸿蒙星河互联的局域网文件互传",
+  "hash": "3f4ad41e366aa56d",
+  "model": "deepseek-flash",
+  "manual": false
+ },
  "SwiftGGTeam/the-swift-programming-language-in-chinese": {
   "summary": "Apple 官方 Swift 编程语言指南的中文翻译，基于 Markdown 持续同步更新",
   "hash": "2756e10822bcbd52",
