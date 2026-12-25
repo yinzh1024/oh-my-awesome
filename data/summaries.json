@@ -1277,6 +1277,12 @@
   "model": "deepseek-flash",
   "manual": false
  },
+ "gelenmedya/rustyfiles": {
+  "summary": "用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、压缩包当文件夹浏览及 Quick Look 式预览，操作不卡顿",
+  "hash": "180558dc76ea3ff6",
+  "model": "deepseek-flash",
+  "manual": false
+ },
  "gfwlist/gfwlist": {
   "summary": "汇集被中国防火墙屏蔽的域名列表，供代理工具自动分流使用",
   "hash": "ecb40a320373c7ea",
@@ -1716,8 +1722,8 @@
   "manual": false
  },
  "l0ng-ai/openidea": {
-  "summary": "用 Rust 重写的 IntelliJ IDEA 风格原生 IDE，支持 60+ 语言，内置编辑器、代码洞察、调试器、Git、终端、数据库与 HTTP 客户端",
-  "hash": "b3caa05630b3e140",
+  "summary": "开源 IDE，支持并行运行多个 coding agent，内置代码智能、调试器、Git、数据库与 HTTP 客户端，覆盖 60+ 语言，Rust 构建跨 mac",
+  "hash": "27e1c1f2b760c5f5",
   "model": "deepseek-flash",
   "manual": false
  },
