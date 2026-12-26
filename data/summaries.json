@@ -48,8 +48,8 @@
   "manual": false
  },
  "78/xiaozhi-esp32": {
-  "summary": "基于MCP协议的ESP32聊天机器人，用C++开发，可在嵌入式硬件上实现语音交互",
-  "hash": "f9fbd93a92d681ac",
+  "summary": "基于 ESP32 的开源实时语音与多模态 AI 交互系统，支持全双工对话、AEC 回声消除与 MCP 控制，可用于陪伴机器人、AI 玩具等智能硬件",
+  "hash": "2475b2ed2fdcf98c",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -1890,8 +1890,8 @@
   "manual": false
  },
  "mbadolato/iTerm2-Color-Schemes": {
-  "summary": "收录 1300 多套 iTerm 终端配色方案，并移植到 Konsole、PuTTY、Kitty、Windows Terminal 等数十种终端",
-  "hash": "72ca4f0f7151f623",
+  "summary": "收录 1300 多套终端配色方案，覆盖 iTerm2 并移植到 Konsole、PuTTY、Kitty、Ghostty 等数十种终端",
+  "hash": "ac914546e26389d6",
   "model": "deepseek-flash",
   "manual": false
  },
