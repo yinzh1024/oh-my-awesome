@@ -2796,8 +2796,8 @@
   "manual": false
  },
  "wechaty/wechaty": {
-  "summary": "TypeScript 编写的对话式 RPA SDK，六行代码即可接入微信、QQ 等平台构建聊天机器人",
-  "hash": "d81a5ad0f9a9b7ca",
+  "summary": "基于 TypeScript 的对话式 RPA SDK，用几行代码即可接入微信等聊天平台，实现机器人自动化",
+  "hash": "835ab34ac5da6fa0",
   "model": "deepseek-flash",
   "manual": false
  },
