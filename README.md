@@ -17,7 +17,7 @@ oh-my-awesome sync --llm --push  # 拉取 → 摘要 → 分类 → 生成 READM
 ```
 
 <!-- oh-my-awesome:begin -->
-> 共 **492** 个项目 · 最后更新：2026-12-27 13:40 UTC · 数据采集：2026-12-27 13:40 UTC
+> 共 **492** 个项目 · 最后更新：2026-12-27 22:28 UTC · 数据采集：2026-12-27 22:28 UTC
 
 ## 目录
 
@@ -43,7 +43,7 @@ oh-my-awesome sync --llm --push  # 拉取 → 摘要 → 分类 → 生成 READM
 _收集类清单，找资料先看这里_
 
 - [996icu/996.ICU](https://github.com/996icu/996.ICU) `★277.2k` - 抗议996工作制的GitHub仓库，开发者可添加公司黑名单并star表达支持
-- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) `★147.1k` - 收录各大品牌设计系统的 DESIGN.md 文件，放入项目即可让编码 Agent 生成风格统一的 UI
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) `★147.3k` - 收录各大品牌设计系统的 DESIGN.md 文件，放入项目即可让编码 Agent 生成风格统一的 UI
 - [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) `★75.1k` - 精选 C/C++ 框架、库、资源和工具链的 awesome 清单，涵盖 cppcon 等社区动态
 - [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) `★63k` - 汇集中国独立开发者项目与产品，展示大家都在做什么，涵盖各类创意作品与技术实践
 - [herrbischoff/awesome-macos-command-line](https://github.com/herrbischoff/awesome-macos-command-line) `★31.2k` - 汇总 macOS 终端命令行技巧与工具的资源列表，涵盖系统管理、网络、安全等实用命令 _(archived)_
@@ -60,33 +60,33 @@ _收集类清单，找资料先看这里_
 
 _大模型、Agent、语音与视觉 AI 工程实践_
 
-- [morluto/rea](https://github.com/morluto/rea) `★512.3k` - TypeScript 编写的逆向工程工具，可从应用行为分析到原生二进制，支持 Android 与 AI 辅助 · TypeScript
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) `★330.1k` - 为 Claude Code、Codex、Cursor 等 AI 编程代理提供技能、记忆、安全与性能优化的 harness 系统 · JavaScript
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) `★301k` - 基于 TypeScript 的 AI Agent 框架，一切皆插件，支持 cordis 依赖注入与 dsh 插件生态 · TypeScript
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) `★276.6k` - 基于Python的AI代理框架，支持Anthropic、ChatGPT、Claude等模型，可随使用不断成长进化 · Python
-- [stablyai/orca](https://github.com/stablyai/orca) `★216.3k` - 用自有订阅（Claude Code、Grok、Codex 等）批量运行机器人集群，支持桌面、移动端与远程运行时，TypeScript 实现 · TypeScript
+- [morluto/rea](https://github.com/morluto/rea) `★512.7k` - TypeScript 编写的逆向工程工具，可从应用行为分析到原生二进制，支持 Android 与 AI 辅助 · TypeScript
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) `★330.4k` - 为 Claude Code、Codex、Cursor 等 AI 编程代理提供技能、记忆、安全与性能优化的 harness 系统 · JavaScript
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) `★301.1k` - 基于 TypeScript 的 AI Agent 框架，一切皆插件，支持 cordis 依赖注入与 dsh 插件生态 · TypeScript
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) `★276.7k` - 基于Python的AI代理框架，支持Anthropic、ChatGPT、Claude等模型，可随使用不断成长进化 · Python
+- [stablyai/orca](https://github.com/stablyai/orca) `★216.9k` - 用自有订阅（Claude Code、Grok、Codex 等）批量运行机器人集群，支持桌面、移动端与远程运行时，TypeScript 实现 · TypeScript
 - [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) `★165.5k` - 基于 Gradio 的 Stable Diffusion 浏览器界面，支持文生图、图生图与插件扩展 · Python
-- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) `★151k` - 输入主题或关键词，用 LLM 加自动化流程一键生成高清短视频，Python 实现，支持字幕与 FFmpeg 合成 · Python
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) `★125.9k` - 让 AI agent 用一条 CLI 读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书，零 API 费用 · Python
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) `★114.8k` - 开源 AI 视频编辑器，用 HTML 编写动画，经 FFmpeg 渲染为 MP4，可配合 Claude Code、Codex 或 Studio 应用剪辑与重制视 · TypeScript
-- [tt-a1i/archify](https://github.com/tt-a1i/archify) `★114.5k` - 把想法、方案或代码库转成交互式图表或单页答案，支持10种图表、架构诊断、故事视频与PR讲解，是适配Claude Code、Codex、Cursor等的Agent · JavaScript
+- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) `★151.1k` - 输入主题或关键词，用 LLM 加自动化流程一键生成高清短视频，Python 实现，支持字幕与 FFmpeg 合成 · Python
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) `★126.6k` - 让 AI agent 用一条 CLI 读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书，零 API 费用 · Python
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) `★115k` - 开源 AI 视频编辑器，用 HTML 编写动画，经 FFmpeg 渲染为 MP4，可配合 Claude Code、Codex 或 Studio 应用剪辑与重制视 · TypeScript
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) `★114.7k` - 把想法、方案或代码库转成交互式图表或单页答案，支持10种图表、架构诊断、故事视频与PR讲解，是适配Claude Code、Codex、Cursor等的Agent · JavaScript
 - [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) `★97.9k` - 把任意代码转成可探索、搜索、提问的交互式知识图谱，支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等 AI 编程工 · TypeScript
-- [infiniflow/ragflow](https://github.com/infiniflow/ragflow) `★95.9k` - 基于Go构建的RAG引擎，已演进为面向AI Agent的上下文基础设施与原生数据库 · Go
-- [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) `★95k` - 轻量级 OCR 工具包，将 PDF 或图片转为结构化数据，支持 100 多种语言，衔接图像与 LLM · Python
+- [infiniflow/ragflow](https://github.com/infiniflow/ragflow) `★96k` - 基于Go构建的RAG引擎，已演进为面向AI Agent的上下文基础设施与原生数据库 · Go
+- [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) `★95.1k` - 轻量级 OCR 工具包，将 PDF 或图片转为结构化数据，支持 100 多种语言，衔接图像与 LLM · Python
 - [opencv/opencv](https://github.com/opencv/opencv) `★92.2k` - 开源计算机视觉库，提供图像处理、目标检测与深度学习推理等 C++ 与 Python 接口 · C++
-- [opendatalab/MinerU](https://github.com/opendatalab/MinerU) `★86.8k` - 将 PDF、Office 等复杂文档转为 LLM 可用的 Markdown/JSON，基于 Python，支持 OCR 与版面分析，服务 Agentic 工作流 · Python
+- [opendatalab/MinerU](https://github.com/opendatalab/MinerU) `★87.1k` - 将 PDF、Office 等复杂文档转为 LLM 可用的 Markdown/JSON，基于 Python，支持 OCR 与版面分析，服务 Agentic 工作流 · Python
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) `★84.3k` - 为 Claude Code、Codex、GitHub Copilot 等 AI 编码工具提供 54 种编辑级图表设计，输出自包含 HTML+SVG，无阴影，告别 · HTML
 - [netdata/netdata](https://github.com/netdata/netdata) `★82.1k` - 全栈可观测性平台，实时采集指标、日志、链路与流量，支持 OpenTelemetry、SNMP、NetFlow 等 2000+ 集成，内置 AI 异常检测 · Go
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) `★81.2k` - 用 Dart 开发的 Android 应用，把 DeepSeek Harness、Claude Code、Codex 等编码 Agent 装进手机，既能本机运行 · Dart
-- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) `★71.7k` - 输入 mass ulw 关键词即可调度多 AI 代理做图工程，TypeScript 编写，兼容 Claude、ChatGPT、Codex 等 · TypeScript
-- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) `★67k` - 通过 Wi-Fi 用 ADB 清理 Android 或 Google TV 预装软件，并换成 Apple TV 风格桌面 · Python
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) `★81.7k` - 用 Dart 开发的 Android 应用，把 DeepSeek Harness、Claude Code、Codex 等编码 Agent 装进手机，既能本机运行 · Dart
+- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) `★71.6k` - 输入 mass ulw 关键词即可调度多 AI 代理做图工程，TypeScript 编写，兼容 Claude、ChatGPT、Codex 等 · TypeScript
+- [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) `★67.1k` - 通过 Wi-Fi 用 ADB 清理 Android 或 Google TV 预装软件，并换成 Apple TV 风格桌面 · Python
 - [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) `★64k` - 为 Claude Code 打造的轻量级元提示与上下文工程系统，用规范驱动开发流程 · JavaScript _(archived)_
 - [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) `★57.4k` - 面向敏捷 AI 驱动开发的突破性方法论，用 Python 实现，融合上下文工程与规范驱动开发，覆盖完整 SDLC · Python
 - [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) `★44.2k` - 基于 TypeScript 的 AI 提示词优化工具，可改写润色 prompt 并支持测试对比，提升 LLM 输出效果 · TypeScript
 - [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) `★42.1k` - 深度集成 IDE 的编码智能体，基于 TypeScript 与 Bun 构建，支持 Claude 等 LLM · TypeScript
 - [datalab-to/marker](https://github.com/datalab-to/marker) `★41.4k` - 用 Python 将 PDF 快速高精度转换为 Markdown 和 JSON · Python
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) `★40.3k` - 纯 Rust 实现的 1.2 MB 轻量 3D 建模引擎，支持 B-rep 建模、CLI 与 MCP 服务，是 headless Blender 的独立替代方案 · Rust
 - [Tencent/WeKnora](https://github.com/Tencent/WeKnora) `★40.1k` - 开源 LLM 知识平台，用 Go 编写，将原始文档转化为可查询的 RAG、自主推理 Agent 和自我维护的 Wiki · Go
-- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) `★40k` - 纯 Rust 实现的 1.2 MB 轻量 3D 建模引擎，支持 B-rep 建模、CLI 与 MCP 服务，是 headless Blender 的独立替代方案 · Rust
 - [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) `★39.7k` - 开源引擎，将连续内容流转化为搜索与监控，支持持久化摄取、混合搜索、告警及格式模型业务规则插件，Go 编写 · Go
 - [suno-ai/bark](https://github.com/suno-ai/bark) `★39.4k` - 基于文本提示生成逼真多语言语音及音效的Transformer音频模型，支持笑声、音乐等非语言声音 · Jupyter Notebook
 - [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) `★39k` - 基于 Python 的 IP 摄像头网络录像机，本地实时目标检测，支持 Google Coral、Home Assistant 与 MQTT · Python
@@ -104,7 +104,7 @@ _大模型、Agent、语音与视觉 AI 工程实践_
 - [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) `★16.9k` - 基于 next-gen Kaldi 和 onnxruntime 的离线语音工具包，支持语音识别、合成、说话人分离、增强、分离与 VAD，覆盖嵌入式、Androi · C++
 - [microsoft/Bringing-Old-Photos-Back-to-Life](https://github.com/microsoft/Bringing-Old-Photos-Back-to-Life) `★15.7k` - 基于 PyTorch 的 GAN 框架，修复破损老照片的划痕、噪点并还原色彩，CVPR 2020 oral 论文官方实现 · Python _(archived)_
 - [chthollyphile/folia-major](https://github.com/chthollyphile/folia-major) `★15k` - 基于 TypeScript 与 React 的多平台音乐播放器，支持本地文件、Navidrome 及在线音乐，主打绚丽歌词动画 · TypeScript
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) `★14.8k` - 仅保留一个 bash 工具和约 200 词提示词的极简 agent harness，让模型自主管理上下文，并实时计量上下文、成本与耗时 · Python
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand) `★14.9k` - 仅保留一个 bash 工具和约 200 词提示词的极简 agent harness，让模型自主管理上下文，并实时计量上下文、成本与耗时 · Python
 - [dataelement/bisheng](https://github.com/dataelement/bisheng) `★12.7k` - 开源企业级 Agent 平台，集成 AI 智能体、工作流、RAG 知识管理与模型统一管理、评测、可观测性及权限管控 · Python
 - [PaddlePaddle/PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) `★12.7k` - 基于 PaddlePaddle 的易用语音工具箱，涵盖自监督学习、流式 ASR 与标点恢复、流式 TTS、声纹识别、端到端语音翻译及关键词检测，曾获 NAACL · Python
 - [x-hw/amazing-qr](https://github.com/x-hw/amazing-qr) `★10.9k` - 用 Python 生成艺术化二维码，支持彩色图片与 GIF 动态二维码 · Python
@@ -180,7 +180,7 @@ _编解码、推拉流、播放器、摄像头与媒体服务_
 - [ossrs/srs](https://github.com/ossrs/srs) `★29.5k` - 高性能实时媒体服务器，支持 RTMP、WebRTC、HLS、SRT、GB28181 等协议及 H.264/H.265/AV1 编解码，AI 驱动，C++ 编写 · C++
 - [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) `★27.5k` - 纯 Rust 从零编写的跨平台下载管理器，支持 BitTorrent、debrid 与多线程加速，界面基于 egui · Rust
 - [Guovin/iptv-api](https://github.com/Guovin/iptv-api) `★26.8k` - 自动采集校验测速 IPTV 直播源并生成可播放结果，支持 M3U/TXT/API 输出、IPv4/IPv6、Docker 与 GitHub Actions 部署 · Python
-- [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) `★26.4k` - 基于 Python asyncio 的跨平台下载管理器，支持 HTTP 与 BitTorrent，采用 Fluent Design 界面 · Python
+- [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) `★26.5k` - 基于 Python asyncio 的跨平台下载管理器，支持 HTTP 与 BitTorrent，采用 Fluent Design 界面 · Python
 - [bluenviron/mediamtx](https://github.com/bluenviron/mediamtx) `★21k` - 基于 Go 的即用型实时音视频服务器与代理，支持 RTSP、RTMP、WebRTC、SRT、LL-HLS、MPEG-TS、RTP 及 Media-over-QU · Go
 - [ZLMediaKit/ZLMediaKit](https://github.com/ZLMediaKit/ZLMediaKit) `★17.9k` - 基于 C++11 的流媒体服务器与客户端框架，支持 WebRTC、RTSP、RTMP、HLS、GB28181、SRT 等十余种协议 · C++
 - [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) `★15k` - 用 Go 编写的通用低延迟媒体网关，支持 RTSP、HLS、WebRTC 等协议，可将摄像头流接入 Home Assistant 与 HomeKit · Go
@@ -216,12 +216,12 @@ _编解码、推拉流、播放器、摄像头与媒体服务_
 - [tsingsee/EasyPlayer](https://github.com/tsingsee/EasyPlayer) `★686` - 免费高效的流媒体播放器，支持 RTSP、RTMP、HLS、HTTP 协议，覆盖 Android、iOS 等平台
 - [gongluck/AnalysisAVP](https://github.com/gongluck/AnalysisAVP) `★645` - 音视频编解码与格式协议分析学习项目，涵盖 h264/aac/flv/mp4/rtmp，集成 ffmpeg、x264、fdk-aac、webrtc、sdl2 等， · C++
 - [OpenIPC/smolrtsp](https://github.com/OpenIPC/smolrtsp) `★521` - 面向 IP 摄像头的轻量级实时流媒体 C 库，支持 H264/H265 与音频，适用于嵌入式设备 · C
-- [scottlamb/retina](https://github.com/scottlamb/retina) `★390` - 基于 Rust 的高层 RTSP 多媒体流库，面向 IP 摄像头，简化实时视频流的拉取与处理 · Rust
+- [scottlamb/retina](https://github.com/scottlamb/retina) `★391` - 基于 Rust 的高层 RTSP 多媒体流库，面向 IP 摄像头，简化实时视频流的拉取与处理 · Rust
 - [zhw2590582/FlvPlayer](https://github.com/zhw2590582/FlvPlayer) `★302` - 用 JavaScript 将 FLV 视频流解码到 canvas 播放，支持 H.264、AAC 与 HTTP-FLV · JavaScript _(archived)_
 - [Mi-Bee-Studio/MiBeeNvr](https://github.com/Mi-Bee-Studio/MiBeeNvr) `★229` - Go 编写的轻量自托管 NVR，单静态二进制零依赖，支持 GB28181/GB35114、热成像测温、RBAC 审计与 ARM 低功耗部署 · Go
 - [VideoExpertsGroup/RTSP.Player.Android](https://github.com/VideoExpertsGroup/RTSP.Player.Android) `★224` - 基于Java的Android RTSP/RTMP播放器，可查看IP摄像头直播流，支持解码与广播 · Java
 - [huajiaofrontend/HJPlayer](https://github.com/huajiaofrontend/HJPlayer) `★169` - 基于 TypeScript 的 HTML5 播放器，借助 Media Source Extension 实现 FLV 和 HLS 流媒体播放 · TypeScript
-- [YuriLin1028/LxMine](https://github.com/YuriLin1028/LxMine) `★63` - 融合 LX Music 音源与 Mineradio 沉浸视觉的跨端音乐播放器，基于 Electron 与 ArkTS 支持 Windows 和 HarmonyO · TypeScript
+- [YuriLin1028/LxMine](https://github.com/YuriLin1028/LxMine) `★64` - 融合 LX Music 音源与 Mineradio 沉浸视觉的跨端音乐播放器，基于 Electron 与 ArkTS 支持 Windows 和 HarmonyO · TypeScript
 - [koraa/sndlink](https://github.com/koraa/sndlink) `★17` - 基于 C++ 的命令行工具，实现低延迟实时音频流传输 · C++
 - [tonarino/pulseaudio-webrtc-audio-processing](https://github.com/tonarino/pulseaudio-webrtc-audio-processing) `★7` - 基于 Google WebRTC 实现的音频处理库，为 PulseAudio 提供回声消除、降噪与自动增益控制
 
@@ -230,7 +230,7 @@ _编解码、推拉流、播放器、摄像头与媒体服务_
 _Android / iOS / 跨平台移动端_
 
 - [flutter/flutter](https://github.com/flutter/flutter) `★181.9k` - 基于 Dart 的跨平台 UI 框架，一套代码快速构建 Android、iOS、桌面等平台精美原生应用 · Dart
-- [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) `★168k` - 基于 Tauri 和 Rust 打造的现代跨平台代理客户端，支持 Windows、macOS 和 Linux，内置 Clash Meta 内核 · Rust
+- [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) `★168.1k` - 基于 Tauri 和 Rust 打造的现代跨平台代理客户端，支持 Windows、macOS 和 Linux，内置 Clash Meta 内核 · Rust
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) `★137.9k` - 开源远程桌面应用，支持自托管，可替代 TeamViewer，基于 Rust 与 Flutter 构建，覆盖 Windows、macOS、Linux、iOS、An · Rust
 - [android/architecture-samples](https://github.com/android/architecture-samples) `★45.9k` - 展示 Android 应用多种架构工具与模式的 Kotlin 示例合集，涵盖 MVVM、MVI 等方案 · Kotlin
 - [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) `★44.3k` - 基于 Rust 和 iced 的跨平台 GUI 工具，实时监控网络流量并支持 IP 地理位置识别 · Rust
@@ -239,14 +239,14 @@ _Android / iOS / 跨平台移动端_
 - [Trinea/android-open-project](https://github.com/Trinea/android-open-project) `★31.8k` - 分类整理 Android 开源项目合集，涵盖各类库与工具，并提供功能更强的网页版检索
 - [square/leakcanary](https://github.com/square/leakcanary) `★30k` - Android 内存泄漏检测库，自动监控并生成引用链报告，支持 Java 与 Kotlin · Kotlin
 - [ayangweb/BongoCat](https://github.com/ayangweb/BongoCat) `★25.4k` - 基于 Rust 的跨平台桌面宠物，猫咪会跟随鼠标和键盘操作实时互动 · Rust
-- [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) `★24k` - 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、压缩包当文件夹浏览及 Quick Look 式预览，操作不卡顿 · Rust
+- [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) `★24.4k` - 用 Rust 编写的 Windows 与 macOS 文件管理器，支持标签页、双栏、压缩包当文件夹浏览及 Quick Look 式预览，操作不卡顿 · Rust
 - [alibaba/flutter-go](https://github.com/alibaba/flutter-go) `★23.6k` - Flutter 开发者帮助 APP，提供 140+ 常用组件 demo 演示与中文文档，基于 Dart 构建 · Dart
 - [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) `★17.3k` - 开源 IDE，支持并行运行多个 coding agent，内置代码智能、调试器、Git、数据库与 HTTP 客户端，覆盖 60+ 语言，Rust 构建跨 mac · TypeScript
-- [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv) `★15.5k` - 参照 tvOS 设计的开源 Android TV 桌面，无广告，开机自动接管，适配小米、TCL 等国产电视，Kotlin 开发 · Kotlin
+- [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv) `★15.6k` - 参照 tvOS 设计的开源 Android TV 桌面，无广告，开机自动接管，适配小米、TCL 等国产电视，Kotlin 开发 · Kotlin
 - [CarGuo/gsy_github_app_flutter](https://github.com/CarGuo/gsy_github_app_flutter) `★15.5k` - 基于 Dart 与 Flutter 的 GitHub 客户端，覆盖跨平台多端实现，功能完整、持续维护，适合学习与日常使用 · Dart
 - [orhanobut/logger](https://github.com/orhanobut/logger) `★13.8k` - 为 Android 打造的简洁美观日志库，支持 JSON 格式化、线程信息与 Logcat 输出，兼容 Timber · Kotlin
 - [vnotex/vnote](https://github.com/vnotex/vnote) `★13.1k` - 基于 C++ 的原生高速笔记平台，支持 Markdown、思维导图、AsciiDoc、Typst、富文本与纯文本编辑 · C++
-- [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) `★8k` - 跨 Mac、Windows、Linux、Android、iOS 与 Web 共享屏幕、应用、文件、剪贴板、通知及鼠标键盘，无需账号、云或同一网络，免费开源 · JavaScript
+- [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) `★8.1k` - 跨 Mac、Windows、Linux、Android、iOS 与 Web 共享屏幕、应用、文件、剪贴板、通知及鼠标键盘，无需账号、云或同一网络，免费开源 · JavaScript
 - [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app) `★7.7k` - 在 Android 手机上把网页打包成 APK 的全功能工具，基于 Kotlin 实现，无需电脑即可完成构建 · Kotlin
 - [ikarus23/MifareClassicTool](https://github.com/ikarus23/MifareClassicTool) `★6.7k` - Android NFC 应用，用于读写和分析 MIFARE Classic RFID 标签，支持密钥管理与安全研究 · Java
 - [1Remote/1Remote](https://github.com/1Remote/1Remote) `★6.3k` - 基于 C# 的 Windows 远程连接管理器，统一整合 RDP、SSH、VNC、SFTP 等协议，一站式管理所有远程会话 · C#
@@ -266,14 +266,14 @@ _Android / iOS / 跨平台移动端_
 
 _Web 框架、UI 库与前端工程化_
 
-- [iptv-org/iptv](https://github.com/iptv-org/iptv) `★147.7k` - 汇集全球公开 IPTV 频道，提供 M3U 播放列表，用 TypeScript 维护 · TypeScript
-- [mrdoob/three.js](https://github.com/mrdoob/three.js) `★122.9k` - 基于 WebGL 的 JavaScript 3D 引擎，可在浏览器中构建 3D 场景、VR 与 AR 体验，支持 Canvas、SVG 和 WebAudio · JavaScript
+- [iptv-org/iptv](https://github.com/iptv-org/iptv) `★147.8k` - 汇集全球公开 IPTV 频道，提供 M3U 播放列表，用 TypeScript 维护 · TypeScript
+- [mrdoob/three.js](https://github.com/mrdoob/three.js) `★123k` - 基于 WebGL 的 JavaScript 3D 引擎，可在浏览器中构建 3D 场景、VR 与 AR 体验，支持 Canvas、SVG 和 WebAudio · JavaScript
 - [d3/d3](https://github.com/d3/d3) `★114.3k` - 用 SVG、Canvas 和 HTML 让数据可视化活起来，基于 Web 标准的经典图表库 · Shell
 - [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) `★80.2k` - 用HTML整理的高性价比生活指南，覆盖健康、理财、法律、社保、婚育、创业等，每条标注成本收益、证据等级与期刊或官方出处 · HTML
-- [ocornut/imgui](https://github.com/ocornut/imgui) `★77.6k` - 轻量级 C++ 即时模式 GUI 库，无冗余依赖，适合游戏引擎与工具开发 · C++
+- [ocornut/imgui](https://github.com/ocornut/imgui) `★77.7k` - 轻量级 C++ 即时模式 GUI 库，无冗余依赖，适合游戏引擎与工具开发 · C++
 - [hakimel/reveal.js](https://github.com/hakimel/reveal.js) `★72.8k` - 基于 HTML 的演示文稿框架，用 JavaScript 编写，支持幻灯片、演讲和网页幻灯片展示 · JavaScript
 - [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) `★70.3k` - 基于Cesium的浏览器端卫星侦察模拟器，在逼真3D地球上实时呈现开源地理空间情报 · JavaScript
-- [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) `★69.5k` - 聚合87家免费LLM提供商共1313个模型端点，统一为/v1接口并支持自定义OpenAI兼容端点，具备智能路由、自动故障转移与密钥加密 · TypeScript
+- [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) `★69.7k` - 聚合87家免费LLM提供商共1313个模型端点，统一为/v1接口并支持自定义OpenAI兼容端点，具备智能路由、自动故障转移与密钥加密 · TypeScript
 - [justjavac/wechat-miniapp-radar](https://github.com/justjavac/wechat-miniapp-radar) `★51.1k` - AI 驱动的小程序技术选型、趋势追踪与迁移诊断工具，TypeScript 实现，支持微信小程序生态 · TypeScript
 - [NaiboWang/EasySpider](https://github.com/NaiboWang/EasySpider) `★44.9k` - 可视化无代码网页爬虫与浏览器自动化工具，图形化设计执行采集任务，基于 JavaScript · JavaScript
 - [impress/impress.js](https://github.com/impress/impress.js) `★38.1k` - 基于 CSS3 变换与过渡的演示框架，灵感来自 Prezi，用 JavaScript 在浏览器中实现缩放旋转式幻灯片 · JavaScript
@@ -291,7 +291,7 @@ _Web 框架、UI 库与前端工程化_
 - [ksky521/nodeppt](https://github.com/ksky521/nodeppt) `★10.3k` - 基于 HTML5 与 CSS3 的网页演示工具，支持 Markdown 编写和多种动画效果 · JavaScript _(archived)_
 - [jgraph/drawio](https://github.com/jgraph/drawio) `★10.1k` - 基于 JavaScript 的纯客户端图表编辑器，支持流程图、白板等通用绘图，无需服务端 · JavaScript
 - [nbedos/termtosvg](https://github.com/nbedos/termtosvg) `★9.8k` - 用 Python 把终端会话录制成 SVG 动画，可嵌入网页，无需视频格式 · Python _(archived)_
-- [agegr/pi-web](https://github.com/agegr/pi-web) `★9.4k` - 为 pi 编码代理提供 Web 界面，基于 TypeScript 构建 · TypeScript
+- [agegr/pi-web](https://github.com/agegr/pi-web) `★9.5k` - 为 pi 编码代理提供 Web 界面，基于 TypeScript 构建 · TypeScript
 - [pablostanley/yoinks](https://github.com/pablostanley/yoinks) `★7.5k` - 终端下载任意视频的 TypeScript 工具，无广告骚扰 · TypeScript
 - [jerryscript-project/jerryscript](https://github.com/jerryscript-project/jerryscript) `★7.4k` - 超轻量级 JavaScript 引擎，用 C 编写，专为物联网设备提供脚本运行时 · C
 - [phoboslab/jsmpeg](https://github.com/phoboslab/jsmpeg) `★6.5k` - 纯 JavaScript 实现的 MPEG1 视频解码器，可在浏览器中直接解码播放 MPEG1 视频流 · JavaScript
@@ -325,10 +325,10 @@ _Web 框架、UI 库与前端工程化_
 
 _用 Rust 写的工具与系统_
 
-- [anomalyco/opencode](https://github.com/anomalyco/opencode) `★236.8k` - 开源编码智能体，TypeScript 编写，可自动完成代码生成与修改任务 · Rust
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) `★236.9k` - 开源编码智能体，TypeScript 编写，可自动完成代码生成与修改任务 · Rust
 - [starship/starship](https://github.com/starship/starship) `★61.4k` - 用 Rust 编写的极速极简命令行提示符，支持 bash、fish、zsh、PowerShell 等任意 shell，可无限自定义 · Rust
-- [helix-editor/helix](https://github.com/helix-editor/helix) `★47.4k` - 基于 Rust 的模态文本编辑器，融合 Kakoune 与 Vim 操作理念，支持多选编辑与内置 LSP · Rust
-- [nushell/nushell](https://github.com/nushell/nushell) `★41.4k` - 用 Rust 编写的结构化数据处理 shell，将文件和命令输出视为表格，支持管道式操作与跨平台运行 · Rust
+- [helix-editor/helix](https://github.com/helix-editor/helix) `★47.5k` - 基于 Rust 的模态文本编辑器，融合 Kakoune 与 Vim 操作理念，支持多选编辑与内置 LSP · Rust
+- [nushell/nushell](https://github.com/nushell/nushell) `★41.5k` - 用 Rust 编写的结构化数据处理 shell，将文件和命令输出视为表格，支持管道式操作与跨平台运行 · Rust
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) `★27.8k` - 用 Rust 编写的原生本地优先罗技鼠标配置工具，通过 HID++ 协议重映射按键、DPI 和 SmartShift，无需账号与遥测 · Rust
 - [hyperium/hyper](https://github.com/hyperium/hyper) `★16.6k` - Rust 的高性能 HTTP 底层库，支持 HTTP/1 与 HTTP/2，是众多框架的底层依赖 · Rust
 - [microsoft/RustTraining](https://github.com/microsoft/RustTraining) `★15.2k` - 微软出品的 Rust 分级培训材料，覆盖入门、进阶到专家三个层次 · Rust
@@ -347,7 +347,7 @@ _用 Go 写的服务与工具_
 
 - [astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) `★43.8k` - 用 Go 从零构建 Web 应用的入门电子书，涵盖路由、模板、数据库、部署等实战内容 · Go
 - [sipeed/picoclaw](https://github.com/sipeed/picoclaw) `★30.2k` - 基于 Go 的轻量级 AI 助手，体积小、速度快，可部署在任何环境，自动处理琐事 · Go
-- [henrygd/beszel](https://github.com/henrygd/beszel) `★28.4k` - 轻量级服务器监控工具，支持历史数据、Docker 统计和告警，基于 Go 开发，适合自托管 · Go
+- [henrygd/beszel](https://github.com/henrygd/beszel) `★28.5k` - 轻量级服务器监控工具，支持历史数据、Docker 统计和告警，基于 Go 开发，适合自托管 · Go
 - [SKeyerror/Psyduck](https://github.com/SKeyerror/Psyduck) `★4.4k` - 用 XMind 2.0 整理 Linux、网络、C++、Golang 与数据库设计等计算机知识 · Go
 - [logdyhq/logdy-core](https://github.com/logdyhq/logdy-core) `★2.3k` - 基于 Go 的实时日志查看器，提供 Web UI，像 tail -f 一样在浏览器中追踪日志 · Go
 - [rogaha/docker-desktop](https://github.com/rogaha/docker-desktop) `★1.2k` - 基于 Docker 的远程虚拟桌面，内置 Firefox 和 LibreOffice，支持无 root 运行与 SSH 访问 · Shell
@@ -502,7 +502,7 @@ _Linux 内核、驱动、C/C++ 与嵌入式物联网_
 - [pfalcon/pycopy](https://github.com/pfalcon/pycopy) `★823` - 极简省内存的 Python 方言，用 C 实现，可跑在桌面、云端、嵌入式、单片机和 IoT 设备上 · C
 - [aizvorski/h264bitstream](https://github.com/aizvorski/h264bitstream) `★810` - 用 C 实现读写 H.264 视频码流的完整函数库，可检查或修改码流头部 · C
 - [ARM-software/optimized-routines](https://github.com/ARM-software/optimized-routines) `★737` - 面向 ARM 处理器的 C 语言优化库函数实现，涵盖数学、字符串、内存等例程 · C
-- [rachitiitr/modern-cpp-tricks](https://github.com/rachitiitr/modern-cpp-tricks) `★719` - 汇总 C++ 现代特性技巧，助力编程面试与算法竞赛
+- [rachitiitr/modern-cpp-tricks](https://github.com/rachitiitr/modern-cpp-tricks) `★718` - 汇总 C++ 现代特性技巧，助力编程面试与算法竞赛
 - [leixiaohua1020/VideoEye](https://github.com/leixiaohua1020/VideoEye) `★717` - 基于 C++ 的开源流媒体分析软件，支持实时抓包与协议解析 · C++
 - [waywardgeek/sonic](https://github.com/waywardgeek/sonic) `★710` - 用C编写的轻量库，可加速或减速语音播放而不改变音调 · C
 - [activesys/libcstl](https://github.com/activesys/libcstl) `★674` - C 语言通用容器库，提供 vector、list、map、set 等 STL 风格数据结构与迭代器 · C
@@ -595,7 +595,7 @@ _字体、图标与设计资源_
 - [subframe7536/maple-font](https://github.com/subframe7536/maple-font) `★30.5k` - 开源等宽编程字体，圆角设计，支持连字与 Nerd-Font 图标，中英文宽度 2:1，可细粒度自定义，适用于 IDE 和终端 · Python
 - [lxgw/LxgwWenKai](https://github.com/lxgw/LxgwWenKai) `★27.7k` - 基于 Klee One 衍生的开源中文字体，兼顾简体繁体与日文，风格清秀易读 · Python
 - [lxgw/LxgwWenKai-Screen](https://github.com/lxgw/LxgwWenKai-Screen) `★2.3k` - 霞鹜文楷屏幕阅读版，优化字形与字重，适合电子屏幕阅读的中文开源字体
-- [jonacruz89/SAWARATSUKI.ServiceLogos](https://github.com/jonacruz89/SAWARATSUKI.ServiceLogos) `★454` - 把服务 Logo 变成可爱风格的开源素材库，请勿随意 Fork
+- [jonacruz89/SAWARATSUKI.ServiceLogos](https://github.com/jonacruz89/SAWARATSUKI.ServiceLogos) `★455` - 把服务 Logo 变成可爱风格的开源素材库，请勿随意 Fork
 
 ## 未分类
 
