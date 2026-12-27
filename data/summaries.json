@@ -822,8 +822,8 @@
   "manual": false
  },
  "blakeblackshear/frigate": {
-  "summary": "基于实时本地目标检测的 IP 摄像头 NVR，支持 Google Coral 与 Home Assistant 集成",
-  "hash": "0b471466dd47136f",
+  "summary": "基于 Python 的 IP 摄像头网络录像机，本地实时目标检测，支持 Google Coral、Home Assistant 与 MQTT",
+  "hash": "06c8bfb559147c17",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -1836,8 +1836,8 @@
   "manual": false
  },
  "lvgl/lvgl": {
-  "summary": "面向小型 MCU 与支持 3D 的 MPU 的免费全功能嵌入式 UI 库，支持 XML 声明式界面、Figma 导入与运行时更新",
-  "hash": "50436da84f1dce70",
+  "summary": "面向小型 MCU 与支持 3D 的 MPU 的免费全功能嵌入式 UI 库，用 C 编写，支持 LVML 声明式界面、Figma 导入与运行时 UI 更新",
+  "hash": "15ce066ed7938466",
   "model": "deepseek-flash",
   "manual": false
  },
