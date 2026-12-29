@@ -107,6 +107,12 @@
   "model": "deepseek-flash",
   "manual": false
  },
+ "BitterSecurity/Decepticon": {
+  "summary": "面向红队的自主渗透测试 AI Agent，基于 Python 与生成式 AI 自动执行漏洞探测与利用测试",
+  "hash": "13c2f638ea2525e7",
+  "model": "deepseek-flash",
+  "manual": false
+ },
  "CarGuo/gsy_github_app_flutter": {
   "summary": "基于 Dart 与 Flutter 的 GitHub 客户端，覆盖跨平台多端实现，功能完整、持续维护，适合学习与日常使用",
   "hash": "d72e8a737eac8a12",
@@ -446,6 +452,12 @@
  "SKeyerror/Psyduck": {
   "summary": "用 XMind 2.0 整理 Linux、网络、C++、Golang 与数据库设计等计算机知识",
   "hash": "a88224aae7292a02",
+  "model": "deepseek-flash",
+  "manual": false
+ },
+ "SchulzCode/Y2Linux": {
+  "summary": "用 C 编写的轻量级 Linux 兼容层，让 Android 设备直接运行 Linux 程序",
+  "hash": "d72bc153cb4c8053",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -2039,6 +2051,12 @@
   "model": "deepseek-flash",
   "manual": false
  },
+ "museaigen/awesome-muse-prompts": {
+  "summary": "精选 Muse 图像与视频 AI 提示词，附视觉预览、来源和结构化 JSON 数据集，支持一键在线生成",
+  "hash": "7ac1ccb44fdb8db3",
+  "model": "deepseek-flash",
+  "manual": false
+ },
  "mutouyun/cpp-ipc": {
   "summary": "基于共享内存的高性能 C++17 进程间通信库，支持 Linux 与 Windows",
   "hash": "e5c9f2ef21235d54",
@@ -2798,6 +2816,12 @@
  "wechaty/wechaty": {
   "summary": "基于 TypeScript 的对话式 RPA SDK，用几行代码即可接入微信等聊天平台，实现机器人自动化",
   "hash": "835ab34ac5da6fa0",
+  "model": "deepseek-flash",
+  "manual": false
+ },
+ "wenyachen/ai-wedding-photo-skill": {
+  "summary": "AI 婚纱照生成 Skill，内置 9 种精选风格与导演式分镜，多模型提示词适配，支持 Codex 直接生图",
+  "hash": "31b64a1320f89902",
   "model": "deepseek-flash",
   "manual": false
  },
