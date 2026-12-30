@@ -1926,8 +1926,8 @@
   "manual": false
  },
  "memovai/mimiclaw": {
-  "summary": "在5美元芯片上跑个人 AI 助手，无需 Linux、Node.js、树莓派或 VPS，用 C 实现端侧硬件智能体操作系统与记忆",
-  "hash": "ef49e2c8f6e00fb8",
+  "summary": "在 5 美元芯片上运行的个人 AI 代理，纯 C 实现，无需 Linux、Node.js 或云服务器，支持启发式学习与端侧记忆",
+  "hash": "a3dc6831d7f2f6ec",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -2324,6 +2324,12 @@
  "portainer/portainer": {
   "summary": "基于 TypeScript 的 Docker 与 Kubernetes 可视化管理界面，支持容器、镜像、Swarm 和 Compose 的部署与监控",
   "hash": "a1c3e55aac4572b7",
+  "model": "deepseek-flash",
+  "manual": false
+ },
+ "poteto/noodle": {
+  "summary": "用 Go 编排多智能体协作，按技能调度任务",
+  "hash": "4890b7d6fdf1d41b",
   "model": "deepseek-flash",
   "manual": false
  },
