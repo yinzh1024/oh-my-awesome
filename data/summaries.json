@@ -972,8 +972,8 @@
   "manual": false
  },
  "clash-verge-rev/clash-verge-rev": {
-  "summary": "基于 Tauri 和 Rust 打造的现代跨平台代理客户端，支持 Windows、macOS 和 Linux，内置 Clash Meta 内核",
-  "hash": "1ea932d20d802ed3",
+  "summary": "基于 Tauri 的跨平台 Clash 代理客户端，支持 Windows、macOS 和 Linux，提供现代化图形界面",
+  "hash": "4f08af7ca169c7d2",
   "model": "deepseek-flash",
   "manual": false
  },
