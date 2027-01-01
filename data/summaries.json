@@ -1380,8 +1380,8 @@
   "manual": false
  },
  "harlanc/xiu": {
-  "summary": "纯 Rust 实现的高性能安全直播媒体服务器，支持 RTMP 集群、RTSP、WebRTC、HTTP-FLV、HLS 及 Media-Over-QUIC",
-  "hash": "501300e477c7cc68",
+  "summary": "纯 Rust 编写的高性能安全直播媒体服务器，支持 MoQ、SRT、RTMP 集群、RTSP、WebRTC、HTTP-FLV 与 HLS",
+  "hash": "0a73788d9d1aaa27",
   "model": "deepseek-flash",
   "manual": false
  },
@@ -2748,8 +2748,8 @@
   "manual": false
  },
  "tt-a1i/archify": {
-  "summary": "把想法、方案或代码库转成交互式图表或单页答案，支持10种图表、架构诊断、故事视频与PR讲解，是适配Claude Code、Codex、Cursor等的Agent",
-  "hash": "b2b6eb71efeab292",
+  "summary": "把想法、方案或代码库转成可交互图表或单页答案，支持 10 种图表、架构诊断、故事视频与 PR 讲解，提供 Agent Skill 和 MCP server 接入",
+  "hash": "921369308d4338cc",
   "model": "deepseek-flash",
   "manual": false
  },
